@@ -1,4 +1,4 @@
-push-swap
-checker
+/push-swap
+/checker
 *.o
 *.exe
